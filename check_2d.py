@@ -253,7 +253,7 @@ def audit_case(module,key,settings,out,progress_every):
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--sources',type=Path,default=Path(__file__).resolve().parents[1]/'benchmarks')
+    parser.add_argument('--sources',type=Path,default=Path(__file__).resolve().parent)
     parser.add_argument('--output',type=Path,default=Path('results/check_2d'))
     parser.add_argument('--cases',nargs='+',choices=['square','cavity','kh'],default=['square','cavity','kh'])
     parser.add_argument('--progress-every',type=int,default=200)

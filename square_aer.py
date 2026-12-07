@@ -3570,6 +3570,15 @@ def main():
     parser.add_argument("--square-size", type=int)
     parser.add_argument("--steps", type=int)
     parser.add_argument("--out")
+    parser.add_argument("--tau", type=float, default=0.8)
+    parser.add_argument("--u0", type=float, default=0.03)
+    parser.add_argument("--v0", type=float, default=0.0)
+    parser.add_argument("--seed", type=int, default=20260913,
+                        help="Base Aer seed for the finite-shot calculation.")
+    parser.add_argument("--no-stabilize", action="store_true",
+                        help="Disable population clipping in the finite-shot calculation.")
+    parser.add_argument("--no-conservation-projection", action="store_true",
+                        help="Disable sampled conserved-moment restoration.")
     parser.add_argument("--allow-large-run", action="store_true",
                         help="Allow more than 250000 estimated Aer circuits.")
     args = parser.parse_args()
@@ -3580,10 +3589,22 @@ def main():
     steps = args.steps if args.steps is not None else (20 if sampled else 2000)
     if min(nx,ny) < 4 or nx & (nx-1) or ny & (ny-1) or not 0 < size < min(nx,ny) or steps < 1:
         parser.error("Use power-of-two grids, an interior obstacle and positive steps.")
+    if not all(math.isfinite(x) for x in (args.tau, args.u0, args.v0)) or args.tau <= 0.5:
+        parser.error("Use finite velocities and tau > 0.5.")
+    if args.seed < 0:
+        parser.error("seed must be nonnegative")
+    if not sampled and (args.no_stabilize or args.no_conservation_projection):
+        parser.error("The safeguard switches apply only to mode shots.")
+    if not sampled and args.tau != 0.8:
+        parser.error("The recorded deterministic comparison uses tau=0.8.")
     options = dict(nx=nx, ny=ny, square_size=size, nsteps=steps,
+                   u0=args.u0, v0=args.v0,
                    out_dir=args.out or f"results/square_{args.mode}")
     if sampled:
-        run_square_qsrt_true_shots_512_2048(**options, allow_large_run=args.allow_large_run)
+        run_square_qsrt_true_shots_512_2048(
+            **options, tau=args.tau, seed=args.seed, stabilize=not args.no_stabilize,
+            conservation_projection=not args.no_conservation_projection,
+            allow_large_run=args.allow_large_run)
     else:
         compare_periodic_square_scattering_qsrt_qmrt_ns(**options)
 

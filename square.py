@@ -3038,7 +3038,7 @@ def main():
     # Retain the earlier repository entry point for finite-shot runs.
     if sys.argv[1:2] == ["shots"]:
         import runpy
-        runpy.run_path(str(Path(__file__).resolve().parents[1] / "variants" / "square_aer.py"),
+        runpy.run_path(str(Path(__file__).resolve().parent / "square_aer.py"),
                        run_name="__main__")
         return
     parser = argparse.ArgumentParser(description=__doc__)

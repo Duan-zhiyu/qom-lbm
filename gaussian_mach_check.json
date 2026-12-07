@@ -1,0 +1,42 @@
+{
+  "scope": "Classical BGK and NS deterministic functions from the released source.",
+  "settings": "Fixed 32x32 grid, viscosity and final time; varied initial amplitude.",
+  "source_sha256": "f845a18b0b3f3b1ef4bc9864097a30505ad00c48f86ad93875158c9861b51572",
+  "numpy_version": "2.3.5",
+  "python_version": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "results": [
+    {
+      "peak": 1.0,
+      "nx": 32,
+      "steps": 8,
+      "mach": 0.401844276877615,
+      "nu": 0.0005609986881410344,
+      "time": 1.5707963267948966,
+      "velocity_error": 0.1570803626850302,
+      "vorticity_error": 0.09943493366234454,
+      "ns_time_check": 1.8700645601671384e-08
+    },
+    {
+      "peak": 0.5,
+      "nx": 32,
+      "steps": 8,
+      "mach": 0.2009221384388075,
+      "nu": 0.0005609986881410344,
+      "time": 1.5707963267948966,
+      "velocity_error": 0.07914142321143046,
+      "vorticity_error": 0.041702444267699076,
+      "ns_time_check": 4.780387499771149e-09
+    },
+    {
+      "peak": 0.25,
+      "nx": 32,
+      "steps": 8,
+      "mach": 0.10046106921940375,
+      "nu": 0.0005609986881410344,
+      "time": 1.5707963267948966,
+      "velocity_error": 0.04068546132824677,
+      "vorticity_error": 0.02762904073106634,
+      "ns_time_check": 1.2013391738651943e-09
+    }
+  ]
+}

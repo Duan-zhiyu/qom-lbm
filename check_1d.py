@@ -12,7 +12,7 @@ import sys
 sys.dont_write_bytecode = True
 import numpy as np
 
-SOURCE = Path(__file__).resolve().parents[1] / 'benchmarks' / 'density_jump.py'
+SOURCE = Path(__file__).resolve().parent / 'density_jump.py'
 
 
 def load_source():

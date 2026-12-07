@@ -10,7 +10,7 @@ import sys
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--solver', type=Path, default=Path(__file__).resolve().parents[1] / 'variants' / 'square_aer.py')
+    parser.add_argument('--solver', type=Path, default=Path(__file__).resolve().parent / 'square_aer.py')
     parser.add_argument('--nx', type=int, default=32)
     parser.add_argument('--ny', type=int, default=16)
     parser.add_argument('--square-size', type=int, default=4)
