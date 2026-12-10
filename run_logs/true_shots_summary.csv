@@ -1,0 +1,3 @@
+shots,nx,ny,square_size,tau,nsteps,seed,true_local_measurement_every_step,circuits_total,backend_measurement_shots_total,peak_vorticity,enstrophy
+512,32,16,4,0.8,20,20260913,1,62520,32010240,0.16877813548617843,0.0005165043245627508
+2048,32,16,4,0.8,20,20260913,1,62520,128040960,0.16858740641407857,0.0005156557595866091

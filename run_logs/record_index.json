@@ -1,0 +1,62 @@
+{
+  "record_type": "Inventory of supplied files; not a new simulation execution log",
+  "packaging_date": "2026-12-10",
+  "files": [
+    {
+      "path": "run_logs/gaussian_mach_check.json",
+      "bytes": 1356,
+      "sha256": "7837c09a97401efb25b8544bbd7d5918286b650819f4e580fc2a1527631c529b"
+    },
+    {
+      "path": "run_logs/reference_2d.csv",
+      "bytes": 1964,
+      "sha256": "f810579c672a50fd97d2a0ad8a0c7de640c3d1f25767661dd7663ee38f4c9eea"
+    },
+    {
+      "path": "run_logs/square_notebook_record.txt",
+      "bytes": 789,
+      "sha256": "e79a897ae9bf23d7c4296666f0b55d2ae0fcd7e33f75e2d612eada5752525db7"
+    },
+    {
+      "path": "run_logs/true_shots_history.csv",
+      "bytes": 5745,
+      "sha256": "a00ba9dac73d05708e384b3a2afeb8d67c798e7cf57b74461eded0de65259764"
+    },
+    {
+      "path": "run_logs/true_shots_summary.csv",
+      "bytes": 322,
+      "sha256": "69961bf1454c006270011e8d9a15e1d139a271e0d3b9ff6b67beeddca0304a73"
+    }
+  ],
+  "square_csv_checks": {
+    "shot_budgets": [
+      512,
+      2048
+    ],
+    "history_rows": 40,
+    "summary_rows": 2,
+    "steps_present_per_budget": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "final_history_counts_match_summary": true
+  }
+}

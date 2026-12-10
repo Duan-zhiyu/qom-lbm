@@ -1,0 +1,18 @@
+2D-Square.ipynb, execution 20. Recorded parameters and final diagnostic.
+{
+  "nx": 256,
+  "ny": 128,
+  "u0": 0.03,
+  "v0": 0.0,
+  "square_size": 20,
+  "nsteps": 2000,
+  "ns_dt": null,
+  "print_stride": 20,
+  "out_dir": "periodic_square_scattering_qsrt_qmrt_ns",
+  "use_wu_shao_rates": true
+}
+
+[sync setup] dx=1.562500e-02, dy=1.562500e-02
+[sync setup] dt_lbm=1.562500e-02, ns_dt=3.125000e-02
+[viscosity ] nu_lat=1.000000e-01, nu_phys=1.562500e-03, tau=0.800000, omega=1.250000
+[periodic square QSRT/QMRT/NS] it=  2000, t=3.125000e+01, ns_done=  1000, diff_qsrt=6.559177e-05, diff_qmrt=8.703898e-05, Err(QSRT-NS,u/v/w)=(2.057616e-03, 6.226308e-04, 2.031528e-02), Err(QMRT-NS,u/v/w)=(2.158532e-03, 6.677665e-04, 2.075252e-02), Err(QMRT-QSRT,u/v/w)=(1.517688e-04, 8.573762e-05, 9.786873e-04)
