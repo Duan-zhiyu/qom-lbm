@@ -1,8 +1,0 @@
-# Tested with CPython 3.12.
-numpy==2.5.3
-scipy==1.18.1
-matplotlib==3.11.2
-pandas==3.0.1
-qiskit==2.5.2
-qiskit-aer==0.17.2
-scikit-image==0.26.0
